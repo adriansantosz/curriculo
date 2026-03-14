@@ -1,0 +1,290 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+/* MENU */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 10%;
+
+background:#020617;
+
+position:sticky;
+top:0;
+
+z-index:1000;
+
+}
+
+nav ul{
+
+display:flex;
+gap:30px;
+
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+
+}
+
+nav a:hover{
+
+color:#38bdf8;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+position:relative;
+
+text-align:center;
+
+overflow:hidden;
+
+}
+
+/* FOTO */
+
+.hero-img{
+
+position: absolute;
+
+bottom:170px;
+
+left:53.5%;
+
+transform:translateX(-53%);
+
+max-height:85%;
+
+width:auto;
+
+z-index:1;
+
+}
+
+/* TEXTO */
+
+.hero-text{
+
+position:absolute;
+
+z-index:2;
+
+max-width:1000px;
+
+padding:20px;
+
+}
+
+.hero-text h1{
+
+font-size:48px;
+
+margin-bottom:15px;
+text-shadow: 0px 4px 12px rgba(0,0,0,0.7);
+
+}
+
+.hero-text h3{
+
+color:#38bdf8;
+
+margin-bottom:15px;
+
+font-size:24px;
+text-shadow: 0px 3px 8px rgba(0,0,0,0.6);
+
+}
+
+.hero-text p{
+
+font-size:18px;
+text-shadow: 0px 3px 8px rgba(0,0,0,0.6);
+
+}
+
+
+/* SEÇÕES */
+
+section{
+
+padding:80px 10%;
+
+}
+
+h2{
+
+font-size:32px;
+
+margin-bottom:30px;
+
+}
+
+/* CARDS */
+
+.card{
+
+background:#1e293b;
+
+padding:25px;
+
+border-radius:8px;
+
+margin-bottom:20px;
+
+}
+
+
+/* HABILIDADES */
+
+.skills{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+.skills span{
+
+background:#38bdf8;
+
+color:black;
+
+padding:10px 20px;
+
+border-radius:20px;
+
+font-weight:bold;
+
+}
+
+
+/* DOCUMENTOS */
+
+.docs{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.btn{
+
+text-decoration:none;
+
+background:#38bdf8;
+
+color:black;
+
+padding:12px 20px;
+
+border-radius:5px;
+
+font-weight:bold;
+
+}
+
+.btn:hover{
+
+background:#0ea5e9;
+
+}
+
+
+/* CONTATO */
+
+#contato p{
+
+margin-bottom:10px;
+text-shadow: 0px 4px 12px rgba(0,0,0,0.7);
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+background:#020617;
+
+margin-top:40px;
+
+}
+
+#objetivo{
+padding:40px 10%;
+text-align:left;
+display:block;
+text-shadow: 0px 4px 12px rgba(0,0,0,0.7);
+}
+
+#objetivo ul{
+margin:0;
+padding-left:25px;
+}
+
+#objetivo li{
+margin-bottom:8px;
+}
+
+.download-btn{
+display:block;
+margin:20px auto;
+background:#22c55e;
+color:white;
+padding:12px 20px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+width:fit-content;
+}
+
+.download-btn:hover{
+background:#16a34a;
+transform:scale(1.05);
+}
